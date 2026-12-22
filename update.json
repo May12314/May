@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.0/ez.apk",
-  "notes": "审计中低项全修：离线队列账号隔离与死信、缓存代际、搜索分页、AI校验、弹窗裁切、报表口径、手势仲裁等。",
-  "sha256": "41bffc72a76e3a2a6b74a58de4d239934d9975e7bb5326940cd72522efd089b2"
+  "versionCode": 44,
+  "versionName": "1.7.1",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.1/ez.apk",
+  "notes": "审计中低项全修+残留补修：开机重排提醒、旧离线队列认领、隐藏金额保留。",
+  "sha256": "873a5135983172255eb0e1279cecd97ca51463db95f6344928dec1acbb4d0ae3"
 }
