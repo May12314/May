@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "1.6.4",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.6.4/ez.apk",
-  "notes": "AI分类查重：整理图标颜色只改现有分类不新建，一级已有「餐饮」不再多出同名二级；新建分类执行层硬拦截同名复用、二级禁止与父级同名、批量逐项查重。AI整理配色覆盖一级+全部二级，漏掉的二级自动按语义搭配图标、父级同色系深浅区分，确认卡一级/二级分组预览，点一次批量应用。",
-  "sha256": "acb928b7560950695be610fb7fc7c94ace69e931f8a42e89f8f452f6e0928072"
+  "versionCode": 38,
+  "versionName": "1.6.5",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.6.5/ez.apk",
+  "notes": "AI助手输入框去掉字数限制：对话输入框改多行增高（最多6行内部滚动），长文本粘贴完整、发送不截断；AI导入账单文本框12行滚动，选文件读取上限由2万字放宽到20万字。",
+  "sha256": "02c6f4888519e752bce54d9e4427426061872bb45f724a1ac8499f2a54de651d"
 }
