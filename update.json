@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "1.6.1",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.6.1/ez.apk",
-  "notes": "修复添加信用卡填欠款变成正余额：未结清余额按欠款正数填、内部负余额计负债，调欠款口径一致，误填正余额可纠正，溢缴款单独显示。信用卡新增信用额度、账单日（存服务器同步）、还款日（本机），详情显示已用/可用额度与使用率、账单日还款日倒计时，账单提醒接入。",
-  "sha256": "94723b73ccb268baadf09bed5adb6b2e2b839cf2fbece7b54f34ffd2fd3376b8"
+  "versionCode": 35,
+  "versionName": "1.6.2",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.6.2/ez.apk",
+  "notes": "添加账户类型靠前、名称带信用卡自动切换，选信用卡立即显示未结清余额/信用额度/账单日/还款日。AI助手新增AI权限分组逐项开关（查账/记账/编辑/删除/新建分类/新建账户/新建标签/模板/周期账单/预算/导入/调余额），默认查账记账新建分类开、删除调余额等高风险关；AI可提议新建分类，确认后先建分类再落账。所有写操作经确认卡。",
+  "sha256": "565b0e1694b1fedb509af3e77be78e305f64226cf9003a5ffc9adaa08e95f15d"
 }
