@@ -1,0 +1,7 @@
+{
+  "versionCode": 30,
+  "versionName": "1.5.7",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.5.7/ez.apk",
+  "notes": "日历滑动切月动画、全版块登录预取缓存、在线更新、天气手动选城市（无需定位）。",
+  "sha256": "7f6a4318761a704a4deed76a73f03d8b447a54a9c19dd65e75fbae09987697e2"
+}
