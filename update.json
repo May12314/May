@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "1.7.1",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.1/ez.apk",
-  "notes": "审计中低项全修+残留补修：开机重排提醒、旧离线队列认领、隐藏金额保留。",
-  "sha256": "873a5135983172255eb0e1279cecd97ca51463db95f6344928dec1acbb4d0ae3"
+  "versionCode": 45,
+  "versionName": "1.7.2",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.2/ez.apk",
+  "notes": "贴膜对零余额/零欠款也生效；设置行标题完整显示；概览票根动效（入场扇形、背卡逐张弹开、切日滑动翻转、浮动光泽）。",
+  "sha256": "b91ba7977238f0b9d9cd4efc037f0ae2e13ad07d80a2a13cf49887536483c47b"
 }
