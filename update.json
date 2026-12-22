@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "1.6.8",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.6.8/ez.apk",
-  "notes": "AI权限全量扩展：移动/合并/删除停用分类、批量改分类账户删除、编辑模板周期标签、账户管理转账导出拆分排序备份目标预算等逐项开关确认卡；只读清单权限明示发送AI服务商；服务器单账本无多账本成员接口本地明示。含v1.6.7日历重影修复与本地预设。",
-  "sha256": "e3f06db21d0bfe9d86737917143752f4b81d43800eea35477d394122c5d13f2b"
+  "versionCode": 42,
+  "versionName": "1.6.9",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.6.9/ez.apk",
+  "notes": "合并分类修复（分页上限致迁移未执行，核对一致才删源）；全代码审计修复批量空操作/重复记账/缓存串数据/导出不可用/更新强制校验等；AI权限按风险分类加搜索，权限清单本地预设。",
+  "sha256": "48a5ef970057bf522bfe1179466a5bcf524c63ed160fb13d4ee555d03149e1f0"
 }
