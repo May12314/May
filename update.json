@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.5.9",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.5.9/ez.apk",
-  "notes": "检查更新绕 CDN 缓存（时间戳+no-cache，raw 地址改走 GitHub API），刚发布立刻能查到；关于页更新清单地址不再截断标题；全 App 输入框长文本拖选可到首尾；日历横滑切月与整页纵向滚动仲裁、慢速横滑不再被长按误判；概览刻度尺拖动逐格连续切日、松手吸附、票根卡同步不滞后。",
-  "sha256": "f6733b55b7e3aec243115f24fa7b8461ab518a6aa297d739b49be32cee868d1f"
+  "versionCode": 33,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.6.0/ez.apk",
+  "notes": "长地址输入框改多行换行全文可见（更新清单/服务器/AI接口/Key/Token），首尾可点选拖选；概览头部同步状态真实百分比；断网可记账存离线队列，联网自动上传防重复，待上传可查看/重试/删除。",
+  "sha256": "853061b68f3859c6c5107b4104150b03d539acb3c9da15be0e12943bb2c9a52e"
 }
