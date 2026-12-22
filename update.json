@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "1.6.9",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.6.9/ez.apk",
-  "notes": "合并分类修复（分页上限致迁移未执行，核对一致才删源）；全代码审计修复批量空操作/重复记账/缓存串数据/导出不可用/更新强制校验等；AI权限按风险分类加搜索，权限清单本地预设。",
-  "sha256": "48a5ef970057bf522bfe1179466a5bcf524c63ed160fb13d4ee555d03149e1f0"
+  "versionCode": 43,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.0/ez.apk",
+  "notes": "审计中低项全修：离线队列账号隔离与死信、缓存代际、搜索分页、AI校验、弹窗裁切、报表口径、手势仲裁等。",
+  "sha256": "41bffc72a76e3a2a6b74a58de4d239934d9975e7bb5326940cd72522efd089b2"
 }
