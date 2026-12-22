@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.5.7",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.5.7/ez.apk",
-  "notes": "日历滑动切月动画、全版块登录预取缓存、在线更新、天气手动选城市（无需定位）。",
-  "sha256": "7f6a4318761a704a4deed76a73f03d8b447a54a9c19dd65e75fbae09987697e2"
+  "versionCode": 31,
+  "versionName": "1.5.8",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.5.8/ez.apk",
+  "notes": "修复日历频繁左右滑动卡死：切月动画可中断并严格复位、按钮连点累积逐月切换、拖动直接接管位移；切月数据加载单飞防抖、新鲜缓存不重复请求、预取不再全量重拉。",
+  "sha256": "bc2b604f4cca1981befdb2f69c6e40807178d8e91d8d0f45f6e3d670cb21056d"
 }
