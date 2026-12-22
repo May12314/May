@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "1.6.7",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.6.7/ez.apk",
-  "notes": "日历滑动重影卡顿修复：水面相位与滑动位移改图层期读取，每帧不再重组双月网格，跟手1:1；滑动时暂停格子晃动防重影；连滑只切一个月不跳月。日历本地预设：网格即时渲染，金额缓存先填、未到留空等同步，不残留上月金额。全App框架本地预设缓存优先，网络只同步数据填入，切页切月零等待。",
-  "sha256": "26b3ea58ea339a63ecc8ef85fbbd4771f69e6a2031f5f0831750883c62d7b803"
+  "versionCode": 41,
+  "versionName": "1.6.8",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.6.8/ez.apk",
+  "notes": "AI权限全量扩展：移动/合并/删除停用分类、批量改分类账户删除、编辑模板周期标签、账户管理转账导出拆分排序备份目标预算等逐项开关确认卡；只读清单权限明示发送AI服务商；服务器单账本无多账本成员接口本地明示。含v1.6.7日历重影修复与本地预设。",
+  "sha256": "e3f06db21d0bfe9d86737917143752f4b81d43800eea35477d394122c5d13f2b"
 }
