@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "1.8.2",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.2/ez.apk",
-  "notes": "交易抽屉占屏88%底部按钮完整露出、卡高字号收紧、金额自适应不截断；审查项全修：optString迁移、Ellipsis补回、fontScale释放、小字号与无障碍、日期边界、提醒跨时区、私网合并、金额整数格式化。",
-  "sha256": "b62ebed27f8960d54ddd708249f53f5faf50fc64be1613b196607b4ab02b3a90"
+  "versionCode": 56,
+  "versionName": "1.8.3",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.3/ez.apk",
+  "notes": "交易抽屉金额区撑满整卡、底部记一笔完整露出。",
+  "sha256": "b5bfee6a2d871f0ebc1b8ec4c1202df9985f69a337e8805bf0c5216094bdd8fe"
 }
