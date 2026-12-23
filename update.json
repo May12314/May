@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "1.7.4",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.4/ez.apk",
-  "notes": "票根动效再加大：背卡扇形逐张弹开、主卡3D翻转、拖动跟手倾斜、刻度尺跟手滚动；修复切日串数据与手势旧日期。动效刻度尺内置预设。",
-  "sha256": "0f7ae862f81a30816a345e5ed87630dd561abaec2240dc6c370ce79af5dbad04"
+  "versionCode": 48,
+  "versionName": "1.7.5",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.5/ez.apk",
+  "notes": "票根缩小、电子书翻书特效、背卡显示相邻日期数据、3D立体感；修复非信用卡账户保存失败。",
+  "sha256": "46d822947117939f7361505fa36b807fd7f7c92608ac7436a7a1c4cc974a0df6"
 }
