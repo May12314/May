@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "1.9.6",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.9.6/ez.apk",
-  "notes": "v1.9.6 12月流水改撕口票根卡：与当日交易/本月还要扣统一紧凑票根样式",
-  "sha256": "113cdc60f1158a3e355c6dcb43bea96198807cce22751aaddee3b08b419017e4"
+  "versionCode": 70,
+  "versionName": "1.9.7",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.9.7/ez.apk",
+  "notes": "v1.9.7 钱包/报告按参考图复刻：展开卡堆叠条三钮三格、最近流水印章票根、待扣账单、预算橙条环图洞察；票根副券与主卡同色",
+  "sha256": "6194a1e7da2f3026418656fd8a7463c05171f8f6671d946090f6a487529565d5"
 }
