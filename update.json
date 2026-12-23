@@ -1,1 +1,7 @@
-{"versionCode": 65, "versionName": "1.9.2", "apkUrl": "https://github.com/May12314/May/releases/download/v1.9.2/ez.apk", "notes": "底栏白边修复：底栏悬浮透明覆盖页面，只留玻璃选项框，随页面与深浅色自适应无色块边界", "sha256": "0ad64bd4a6e63e5a5cfa9c613d23daae0d06ff6c80335d60ead95b78e0283efe"}
+{
+  "versionCode": 66,
+  "versionName": "1.9.3",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.9.3/ez.apk",
+  "notes": "分段玻璃动效+关闭玻璃钮+去掉记一笔标题+日历图一玻璃复刻",
+  "sha256": "f3031cff9a9213e009e2b4a790bccf9aa9d340be447e1a267cb13ad6bf2756ed"
+}
