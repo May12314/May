@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "1.7.6",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.6/ez.apk",
-  "notes": "票根按当日记账笔数堆叠，一笔一张、背卡逐笔数据，样式贴近参考图；翻书特效与3D保留。",
-  "sha256": "dc1da283c6eb3616ec0ee1d88601c901a0d28e0b8bfa8e5884b50ba54404b2c9"
+  "versionCode": 50,
+  "versionName": "1.7.7",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.7/ez.apk",
+  "notes": "拖刻度尺连续平滑滚动，票根随拖翻页过渡、背景色逐日渐变、标题同步、松手吸附；票根按笔数不设上限；更新弹窗改紧凑。",
+  "sha256": "7041af65e557f67e2cb39cae82bebedb3ec363a3c5a014aab00c24c012acdb74"
 }
