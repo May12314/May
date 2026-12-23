@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "1.8.5",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.5/ez.apk",
-  "notes": "撕口上下半圆缺口真镂空+锯齿带，底部记一笔完整露出",
-  "sha256": "bb4e4e2a8141a7c56aae2322269cc4778d4a2adcee47d9d93bf4034b906b35f1"
+  "versionCode": 59,
+  "versionName": "1.8.6",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.6/ez.apk",
+  "notes": "移植Flutter Demo票根参数：两半撕口副券微倾，记一笔悬浮不被裁",
+  "sha256": "e8ab1a1dedbec2cd616bba2e421131bef5042aae26588c4cd64855909a62488b"
 }
