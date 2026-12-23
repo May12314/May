@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "1.8.6",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.6/ez.apk",
-  "notes": "移植Flutter Demo票根参数：两半撕口副券微倾，记一笔悬浮不被裁",
-  "sha256": "e8ab1a1dedbec2cd616bba2e421131bef5042aae26588c4cd64855909a62488b"
+  "versionCode": 60,
+  "versionName": "1.8.7",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.7/ez.apk",
+  "notes": "去底部黑边（导航栏与抽屉同色），交易票根加3D厚度投影透视",
+  "sha256": "931e6c8e2f5434e042ace4a7dc0c3c50bb97349842d44550649ef2af87a1262c"
 }
