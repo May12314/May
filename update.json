@@ -2,6 +2,6 @@
   "versionCode": 60,
   "versionName": "1.8.7",
   "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.7/ez.apk",
-  "notes": "去底部黑边（导航栏与抽屉同色），交易票根加3D厚度投影透视",
-  "sha256": "931e6c8e2f5434e042ace4a7dc0c3c50bb97349842d44550649ef2af87a1262c"
+  "notes": "去底部黑边，票根3D厚度投影，尾部副券显示卡面颜色",
+  "sha256": "5d84a0e282d5f596aa05b07ebcd625dc0dcf55e057eb84aa82f04156a6a14aea"
 }
