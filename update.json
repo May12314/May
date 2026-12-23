@@ -1,1 +1,1 @@
-{"versionCode": 64, "versionName": "1.9.1", "apkUrl": "https://github.com/May12314/May/releases/download/v1.9.1/ez.apk", "notes": "底栏跟手液态动效：胶囊连续跟手拉伸、邻近图标放大、松手弹簧吸附；底栏周围绿色背景去掉与页面同色", "sha256": "25d09053687897f990ae8e1931e6c0d8af673fcb0d0ba8b6586dd9057494367c"}
+{"versionCode": 65, "versionName": "1.9.2", "apkUrl": "https://github.com/May12314/May/releases/download/v1.9.2/ez.apk", "notes": "底栏白边修复：底栏悬浮透明覆盖页面，只留玻璃选项框，随页面与深浅色自适应无色块边界", "sha256": "0ad64bd4a6e63e5a5cfa9c613d23daae0d06ff6c80335d60ead95b78e0283efe"}
