@@ -1,7 +1,1 @@
-{
-  "versionCode": 60,
-  "versionName": "1.8.7",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.7/ez.apk",
-  "notes": "去底部黑边，票根3D厚度投影，尾部副券显示卡面颜色",
-  "sha256": "5d84a0e282d5f596aa05b07ebcd625dc0dcf55e057eb84aa82f04156a6a14aea"
-}
+{"versionCode":61,"versionName":"1.8.8","apkUrl":"https://github.com/May12314/May/releases/download/v1.8.8/ez.apk","notes":"抽屉按条目自适应高度、按钮上移、卡面颜色同步；合并另一版UI动效与玻璃/水池效果","sha256":"ba81a0a518bb9e49be06c211b7128aed3326522fd6c3acb11e893c8f84a6fe4b"}
