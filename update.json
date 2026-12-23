@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "1.7.9",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.9/ez.apk",
-  "notes": "内置 MiSans 10 字重为默认全局字体，安装即生效无需导入；已选自定义字体不覆盖。",
-  "sha256": "12db14d1fceda97e7940d791e55fd589f82c6fc1b878adb839149b5306b9f501"
+  "versionCode": 53,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.0/ez.apk",
+  "notes": "修复记一笔分类/账户抽屉打不开与概览点票根遮罩残留；发布前全代码审计同类入口。",
+  "sha256": "091ed95f747a7d0fe1ec717ea09033a0538e388d734867ab7f3e5fc152504f6d"
 }
