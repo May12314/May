@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "1.9.5",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.9.5/ez.apk",
-  "notes": "v1.9.5 日历页按参考图复刻：头部/按钮/天气胶囊位置尺寸、玻璃水池面板贴合、日期格金额与未来周期图标、当日票根卡、本月还要扣区、底栏58dp",
-  "sha256": "221f0965f3ab3c19fe4a0b26d6e4e63efde718f3b111ea9f706a7bd068c6bce5"
+  "versionCode": 69,
+  "versionName": "1.9.6",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.9.6/ez.apk",
+  "notes": "v1.9.6 12月流水改撕口票根卡：与当日交易/本月还要扣统一紧凑票根样式",
+  "sha256": "113cdc60f1158a3e355c6dcb43bea96198807cce22751aaddee3b08b419017e4"
 }
