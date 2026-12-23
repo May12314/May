@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "1.8.3",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.3/ez.apk",
-  "notes": "交易抽屉金额区撑满整卡、底部记一笔完整露出。",
-  "sha256": "b5bfee6a2d871f0ebc1b8ec4c1202df9985f69a337e8805bf0c5216094bdd8fe"
+  "versionCode": 57,
+  "versionName": "1.8.4",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.4/ez.apk",
+  "notes": "交易抽屉按参考图量测重做：修复抽屉被状态栏下推致底部按钮裁切，卡高/图标/金额区比例贴参考图；装饰图标无障碍与省略号修复。",
+  "sha256": "0857605034f10d388c6a7145a0335171b0feb40391436929636663cf6642e138"
 }
