@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.0/ez.apk",
-  "notes": "修复记一笔分类/账户抽屉打不开与概览点票根遮罩残留；发布前全代码审计同类入口。",
-  "sha256": "091ed95f747a7d0fe1ec717ea09033a0538e388d734867ab7f3e5fc152504f6d"
+  "versionCode": 54,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.8.1/ez.apk",
+  "notes": "交易抽屉按参考图量测、自适应分辨率、静态审查逐项修复。",
+  "sha256": "a8c6bd17f2d52045aa2c7b59b046fbe70ffd6faf3a710d6e19559337b173e8f0"
 }
