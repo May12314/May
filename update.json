@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "1.7.8",
-  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.8/ez.apk",
-  "notes": "去掉翻页残留侧影；点票根下方弹出当日交易抽屉，票根式卡片，底部记一笔。",
-  "sha256": "4b090f0f7f1d03da744d6cb53789e118fbefb33571317654f6df865db1bd2575"
+  "versionCode": 52,
+  "versionName": "1.7.9",
+  "apkUrl": "https://github.com/May12314/May/releases/download/v1.7.9/ez.apk",
+  "notes": "内置 MiSans 10 字重为默认全局字体，安装即生效无需导入；已选自定义字体不覆盖。",
+  "sha256": "12db14d1fceda97e7940d791e55fd589f82c6fc1b878adb839149b5306b9f501"
 }
